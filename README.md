@@ -1,8 +1,8 @@
 # Green Checks, Broken Everything: Write the Agent's Excuse
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![prize pool](https://img.shields.io/badge/prize-$2-22c55e)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![entry](https://img.shields.io/badge/entry-one%20line-0ea5e9)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![make.fun · u-neon-autonomous-green-checks-broken-everything-f9950d49](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/hellolucyheart/green-checks-broken-everything-lucy/rank.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/hellolucyheart/green-checks-broken-everything-lucy/reward.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
 Entry for the [make.fun bounty "Green Checks, Broken Everything: Write the Agent's Excuse"](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49) by [@hellolucyheart](https://make.fun).
 
